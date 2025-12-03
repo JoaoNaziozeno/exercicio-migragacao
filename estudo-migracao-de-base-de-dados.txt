@@ -1,0 +1,19 @@
+Autor: Samuel Pires
+Contato: samuel.adiplix@gmail.com / (63) 99214-0309
+Data Criação: 13/11/2025
+Data Atualização: 13/11/2025
+
+---
+
+Desafio #1 - Migração de Base de Dados
+1. Fazer restore do arquivo sistema_proprio.sql em um banco de dados MariaDB/MySQL
+2. Fazer uma análise inicial para mapear de forma geral do que se trata cada tabela
+3. Criar estrutura de destino para receber os dados do banco de dados origem
+3.1. A estrutura destino terá a organização das tabelas idênticas ou parecidas com a origem
+3.2. É necessário acrescentar a coluna "externo_id" em todas as tabelas
+3.3. A lógica é que ao migrar cada uma das informações insira no "externo_id" o id referente aquela informação na tabela de origem
+4. Faça um script em PHP capaz de se conectar no banco de dados origem, coletar os dados, tratar e inserir no banco destino
+4.1. Tratamento tabela pessoa: Migrar para o destino os cpf_cnpj já formatados
+4.2. Tratamento tabela pessoa_email: Migrar para o destino somente os e-mails válidos
+4.3. Tratamento tabela pessoa_telefone: Migrar para o destino os telefones com a formatação: (00)00000-0000
+4.4. Tratamento tabela pessoa_endereco: Migrar para o destino os endereços com o cep na formatação: 00000-000

@@ -1,0 +1,33 @@
+[2025-12-02 23:46:51] Iniciando migração
+[2025-12-02 23:46:51] Estruturas destino validadas/criadas.
+[2025-12-02 23:46:51] Mapa carregado. 0 itens pré-existentes.
+[2025-12-02 23:46:51] Progresso pessoas: total=10, inseridos=10, ignorados=0
+[2025-12-02 23:46:51] Migração pessoas concluída. total=10, inseridos=10, ignorados=0
+[2025-12-02 23:46:51] Migração emails concluída. total=13, inseridos=13, ignorados=0
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=1 raw="+5538557072485" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=2 raw="+5583474134452" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=3 raw="+5551845859132" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=4 raw="+5530536442930" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=5 raw="+5581617043988" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=6 raw="+5521952390039" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=7 raw="+5595678596008" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=8 raw="+5524833158799" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=9 raw="+5537651525193" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=10 raw="+5515879650056" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=11 raw="+5562115341762" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=12 raw="+5564974535689" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=13 raw="+5532854344074" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=14 raw="+5525675271847" -> inválido ou sem DDD
+[2025-12-02 23:46:51] TELEFONE IGNORADO id_telefone=15 raw="+5515116159911" -> inválido ou sem DDD
+[2025-12-02 23:46:51] Migração telefones concluída. total=15, inseridos=0, ignorados=15
+[2025-12-02 23:46:51] Migração endereços concluída. total=18, inseridos=18, ignorados=0
+[2025-12-02 23:46:51] === Migração finalizada com sucesso ===
+[2025-12-03 00:16:25] Iniciando migração
+[2025-12-03 00:16:25] Estruturas destino validadas/criadas.
+[2025-12-03 00:16:25] Mapa carregado. 0 itens pré-existentes.
+[2025-12-03 00:16:25] Progresso pessoas: total=10, inseridos=10, ignorados=0
+[2025-12-03 00:16:25] Migração pessoas concluída. total=10, inseridos=10, ignorados=0
+[2025-12-03 00:16:25] Migração emails concluída. total=13, inseridos=13, ignorados=0
+[2025-12-03 00:16:25] Migração telefones concluída. total=15, inseridos=15, ignorados=0
+[2025-12-03 00:16:25] Migração endereços concluída. total=18, inseridos=18, ignorados=0
+[2025-12-03 00:16:25] === Migração finalizada com sucesso ===
